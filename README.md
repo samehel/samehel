@@ -7,7 +7,7 @@
 </picture>
 
 <a href="https://samehel.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=640&height=48&lines=%3C+%F0%9F%91%8B+Hello,+World!+%2F%3E;%3C+%F0%9F%91%8B+Hola,+World!+%2F%3E;%3C+%F0%9F%91%8B+Namaste,+World!+%2F%3E;%3C+%F0%9F%91%8B+%D8%A3%D9%87%D9%84%D8%A7,+World!+%2F%3E;%3C+%F0%9F%91%8B+N%C7%90+H%C4%83o,+World!+%2F%3E;%3C+%F0%9F%91%8B+Bonjour,+World!+%2F%3E;%3C+%F0%9F%91%8B+Ciao,+World!+%2F%3E;Designing+AI+microservices+end+to+end;Shipping+LLM+integrations+%26+AI+agents" alt="Hello, World! in seven languages, then: designing AI microservices end to end, shipping LLM integrations and AI agents" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=48&lines=%3C+%F0%9F%91%8B+Hello,+World!+%2F%3E;%3C+%F0%9F%91%8B+Hola,+World!+%2F%3E;%3C+%F0%9F%91%8B+Namaste,+World!+%2F%3E;%3C+%F0%9F%91%8B+%D8%A3%D9%87%D9%84%D8%A7,+World!+%2F%3E;%3C+%F0%9F%91%8B+N%C7%90+H%C4%83o,+World!+%2F%3E;%3C+%F0%9F%91%8B+Bonjour,+World!+%2F%3E;%3C+%F0%9F%91%8B+Ciao,+World!+%2F%3E;Designing+AI+microservices+end+to+end;Shipping+LLM+integrations+%26+AI+agents" alt="Hello, World! in seven languages, then: designing AI microservices end to end, shipping LLM integrations and AI agents" />
 </a>
 
 </div>
@@ -71,42 +71,42 @@ education:
 
 ### ◈ AI & ML
 
-![LLM](https://img.shields.io/badge/LLM_Integration-0D1117?style=for-the-badge&logo=openai&logoColor=00D9FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![Claude Code](https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=00D9FF)
+![LLM](https://img.shields.io/badge/LLM_Integration-18181B?style=for-the-badge&logo=openai&logoColor=A78BFA)
+![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=for-the-badge&logo=fastapi&logoColor=A78BFA)
+![PyTorch](https://img.shields.io/badge/PyTorch-18181B?style=for-the-badge&logo=pytorch&logoColor=A78BFA)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-18181B?style=for-the-badge&logo=scikitlearn&logoColor=A78BFA)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-18181B?style=for-the-badge&logo=huggingface&logoColor=A78BFA)
+![Claude Code](https://img.shields.io/badge/Claude_Code-18181B?style=for-the-badge&logo=anthropic&logoColor=A78BFA)
 
 ### ◈ Backend
 
-![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=00D9FF)
-![.NET](https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Django](https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=44B78B)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=DC382D)
+![C#](https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=A1A1AA)
+![.NET](https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=A1A1AA)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=A1A1AA)
+![Express](https://img.shields.io/badge/Express-18181B?style=for-the-badge&logo=express&logoColor=A1A1AA)
+![Python](https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=A1A1AA)
+![Django](https://img.shields.io/badge/Django-18181B?style=for-the-badge&logo=django&logoColor=A1A1AA)
+![Redis](https://img.shields.io/badge/Redis-18181B?style=for-the-badge&logo=redis&logoColor=A1A1AA)
 
 ### ◈ Frontend
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00D9FF)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=00D9FF)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00D9FF)
-![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=00D9FF)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=A1A1AA)
+![React](https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=A1A1AA)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=for-the-badge&logo=nextdotjs&logoColor=A1A1AA)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-18181B?style=for-the-badge&logo=tailwindcss&logoColor=A1A1AA)
+![Vite](https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=A1A1AA)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=A1A1AA)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=A1A1AA)
 
 ### ◈ Databases & DevOps
 
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Nginx](https://img.shields.io/badge/Nginx-0D1117?style=for-the-badge&logo=nginx&logoColor=009639)
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=A1A1AA)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=A1A1AA)
+![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=for-the-badge&logo=mongodb&logoColor=A1A1AA)
+![Docker](https://img.shields.io/badge/Docker-18181B?style=for-the-badge&logo=docker&logoColor=A1A1AA)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=for-the-badge&logo=githubactions&logoColor=A1A1AA)
+![Nginx](https://img.shields.io/badge/Nginx-18181B?style=for-the-badge&logo=nginx&logoColor=A1A1AA)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=A1A1AA)
 
 </div>
 
@@ -134,8 +134,6 @@ education:
   <img src="https://raw.githubusercontent.com/samehel/samehel/output/stats-languages-dark.svg" width="100%" alt="Language mix and average contributions per weekday">
 </picture>
 
-<sub>Rebuilt daily from the GitHub API by <a href="./scripts/build_stats.py"><code>scripts/build_stats.py</code></a> · counts include private contributions · languages weighted √bytes × √repos</sub>
-
 <br/><br/>
 
 <picture>
@@ -152,11 +150,11 @@ education:
 
 <div align="center">
 
-<a href="https://samehel.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=safari&logoColor=00D9FF" /></a> <a href="https://linkedin.com/in/sameh-elwakeel" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a> <a href="https://github.com/samehel" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://dev.to/samehel" target="_blank"><img src="https://img.shields.io/badge/dev.to-0D1117?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
+<a href="https://samehel.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=safari&logoColor=A1A1AA" /></a> <a href="https://linkedin.com/in/sameh-elwakeel" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=A1A1AA" /></a> <a href="https://github.com/samehel" target="_blank"><img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=A1A1AA" /></a> <a href="https://dev.to/samehel" target="_blank"><img src="https://img.shields.io/badge/dev.to-18181B?style=for-the-badge&logo=devdotto&logoColor=A1A1AA" /></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=samehel&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=samehel&label=PROFILE+VIEWS&color=7C3AED&labelColor=18181B&style=for-the-badge" alt="Profile views" />
 
 </div>
 

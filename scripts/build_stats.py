@@ -289,7 +289,7 @@ def overview(s, t):
         cx = x0 + pitch * (i + .5)
         h = max(3, (base - top - 26) * v / mx)
         last = i == len(yrs) - 1
-        col = t["accent2"] if last else t["accent"]
+        col = t["accent_hi"] if last else t["accent"]
         b.append(f'<rect class="grow" style="animation-delay:{0.5 + i * 0.12:.2f}s" x="{cx - bw / 2:.1f}" '
                  f'y="{base - h:.1f}" width="{bw:.1f}" height="{h:.1f}" rx="4" fill="{col}" '
                  f'fill-opacity="{1 if last else .35 + .65 * i / len(yrs):.2f}"/>')
@@ -329,7 +329,7 @@ def activity(s, t):
     for i, v in enumerate(vals):
         x = x0 + i * pitch + (pitch - bw) / 2
         h = max(0, base - sy(v))
-        col = t["accent2"] if i == peak_i else t["accent"]
+        col = t["accent_hi"] if i == peak_i else t["accent"]
         op = 1 if i == peak_i else .55
         if h > 0:
             b.append(f'<rect class="grow" style="animation-delay:{0.2 + i * 0.022:.3f}s" x="{x:.1f}" y="{base - h:.1f}" '
@@ -347,7 +347,7 @@ def activity(s, t):
     anchor = "end" if peak_i > len(vals) * .8 else "start"
     dx = -10 if anchor == "end" else 10
     b.append(f'<g class="fade" style="animation-delay:2s"><text x="{px + dx:.1f}" y="{sy(vals[peak_i]) - 10:.1f}" '
-             f'text-anchor="{anchor}" style="font:700 15px {MONO};fill:{t["accent2"]}">peak {vals[peak_i]} · '
+             f'text-anchor="{anchor}" style="font:700 15px {MONO};fill:{t["accent_hi"]}">peak {vals[peak_i]} · '
              f'wk of {weeks[peak_i][0]:%d %b}</text></g>')
     # month labels
     prev = None
@@ -433,7 +433,7 @@ def languages(s, t):
     for i, v in enumerate(wd):
         bxc = bx0 + pitch * (i + .5)
         h = max(3, (base - top) * v / mx)
-        col = t["accent2"] if i == best else t["accent"]
+        col = t["accent_hi"] if i == best else t["accent"]
         b.append(f'<rect class="grow" style="animation-delay:{0.5 + i * 0.09:.2f}s" x="{bxc - bw / 2:.1f}" y="{base - h:.1f}" '
                  f'width="{bw:.1f}" height="{h:.1f}" rx="5" fill="{col}" fill-opacity="{1 if i == best else .5}"/>')
         b.append(f'<text class="fade" style="animation-delay:{1.1 + i * 0.09:.2f}s;font:600 15px {MONO};fill:{t["fg"]}" '

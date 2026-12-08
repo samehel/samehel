@@ -9,7 +9,7 @@ reads correctly with prefers-reduced-motion or when a renderer ignores animation
 import sys
 from pathlib import Path
 
-from theme import MONO, SANS, THEMES, REDUCED
+from theme import MONO, SANS, THEMES, REDUCED, VIOLET, NEUTRAL
 
 
 def hero(t):
@@ -74,13 +74,13 @@ def hero(t):
 <title id="t">Sameh Elwakeel, Senior AI Architect</title>
 <desc id="d">Animated terminal banner: Sameh Elwakeel, Senior AI Architect. Ontario, Canada and Cairo, Egypt. A small neural network routes prompt, context and tools into agents and services.</desc>
 <style>
-.e{{stroke:{t["edge"]};stroke-width:1.5;fill:none}}
+.e{{stroke:{t["border"]};stroke-width:1.5;fill:none}}
 .p{{stroke:{t["accent"]};stroke-width:2.5;fill:none;stroke-linecap:round;stroke-dasharray:9 120;stroke-dashoffset:-110;animation:flow 2.4s linear infinite both}}
 @keyframes flow{{from{{stroke-dashoffset:9}}to{{stroke-dashoffset:-110}}}}
 .n{{animation:pop .5s ease-out both}}
 @keyframes pop{{from{{opacity:0}}to{{opacity:1}}}}
 .node{{fill:{t["panel"]};stroke:{t["accent"]};stroke-width:2}}
-.node.hot{{stroke:{t["accent2"]};stroke-width:2.5}}
+.node.hot{{stroke:{t["accent_hi"]};stroke-width:2.5}}
 .core{{fill:{t["accent"]};animation:glow 2.4s ease-in-out infinite}}
 @keyframes glow{{0%,100%{{opacity:.35}}50%{{opacity:1}}}}
 .halo{{fill:none;stroke:{t["accent"]};stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}}
@@ -104,7 +104,7 @@ def hero(t):
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="16" fill="{t["panel"]}" stroke="{t["border"]}" stroke-width="2"/>
 <path d="M1 17 a16 16 0 0 1 16 -16 H{W - 17} a16 16 0 0 1 16 16 V44 H1 Z" fill="{t["bar"]}"/>
 <line x1="1" y1="44" x2="{W - 1}" y2="44" stroke="{t["border"]}" stroke-width="1.5"/>
-<circle cx="28" cy="23" r="6.5" fill="#FF5F57"/><circle cx="50" cy="23" r="6.5" fill="#FEBC2E"/><circle cx="72" cy="23" r="6.5" fill="#28C840"/>
+<circle cx="28" cy="23" r="6.5" fill="{t["dots"]}"/><circle cx="50" cy="23" r="6.5" fill="{t["dots"]}"/><circle cx="72" cy="23" r="6.5" fill="{t["dots"]}"/>
 <text x="{W / 2}" y="28" text-anchor="middle" style="font:500 14px {MONO};fill:{t["muted"]}">samehel@dev: ~/profile</text>
 <g class="live"><circle cx="{W - 120}" cy="23" r="4.5" fill="{t["ok"]}"/></g>
 <text x="{W - 108}" y="28" style="font:600 13px {MONO};fill:{t["muted"]}">ONLINE</text>
@@ -168,18 +168,18 @@ def timeline(t):
 <desc id="d">Generative AI startup for marketing and communications teams, remote, June 2026 to present. Joined as Full Stack Engineer in June 2026, full-time from July 2026 after passing probation, moved to AI Engineer, promoted to Senior AI Architect in October 2026.</desc>
 <style>
 .rail{{stroke:{t["edge"]};stroke-width:4;stroke-linecap:round}}
-.prog{{stroke:url(#g);stroke-width:4;stroke-linecap:round;stroke-dasharray:{span};stroke-dashoffset:0;animation:draw {total}s cubic-bezier(.4,0,.2,1) {start}s both}}
+.prog{{stroke:{t["accent"]};stroke-width:4;stroke-linecap:round;stroke-dasharray:{span};stroke-dashoffset:0;animation:draw {total}s cubic-bezier(.4,0,.2,1) {start}s both}}
 @keyframes draw{{from{{stroke-dashoffset:{span}}}to{{stroke-dashoffset:0}}}}
 .ms,.lab{{animation:in .5s ease-out both}}
 @keyframes in{{from{{opacity:.15}}to{{opacity:1}}}}
 .dot{{fill:{t["panel"]};stroke:{t["accent"]};stroke-width:3}}
-.dot.now{{stroke:{t["accent2"]}}}
+.dot.now{{stroke:{t["accent_hi"]}}}
 .pip{{fill:{t["accent"]}}}
-.pip.now{{fill:{t["accent2"]}}}
-.halo{{fill:none;stroke:{t["accent2"]};stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0;animation:ring 2.2s ease-out {end_at + .3:.2f}s infinite}}
+.pip.now{{fill:{t["accent_hi"]}}}
+.halo{{fill:none;stroke:{t["accent_hi"]};stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0;animation:ring 2.2s ease-out {end_at + .3:.2f}s infinite}}
 @keyframes ring{{0%{{opacity:.7;transform:scale(.6)}}80%,100%{{opacity:0;transform:scale(1.7)}}}}
 .date{{font:700 17px {MONO};fill:{t["accent"]};letter-spacing:1px}}
-.date.now{{fill:{t["accent2"]}}}
+.date.now{{fill:{t["accent_hi"]}}}
 .role{{font:700 23px {SANS};fill:{t["fg"]}}}
 .sub{{font:500 17px {SANS};fill:{t["muted"]}}}
 .head{{font:700 16px {MONO};fill:{t["muted"]};letter-spacing:1.5px}}
@@ -188,8 +188,6 @@ def timeline(t):
 .foot{{font:500 18px {SANS};fill:{t["fg"]};animation:in .8s ease-out {end_at:.2f}s both}}
 {REDUCED}
 </style>
-<defs><linearGradient id="g" x1="{xs[0]}" y1="0" x2="{xs[-1]}" y2="0" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="{t["accent"]}"/><stop offset="1" stop-color="{t["accent2"]}"/></linearGradient></defs>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="16" fill="{t["panel"]}" stroke="{t["border"]}" stroke-width="2"/>
 <text x="48" y="48" class="head">GENERATIVE AI STARTUP · MARKETING &amp; COMMS TEAMS</text>
 <g class="live"><circle cx="{W - 298}" cy="42" r="5" fill="{t["ok"]}"/></g>
@@ -214,12 +212,12 @@ def divider():
 {REDUCED}
 </style>
 <defs>
-<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#00D9FF" stop-opacity="0"/><stop offset=".5" stop-color="#00C2E0"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="{VIOLET}" stop-opacity="0"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect x="0" y="8" width="{W}" height="4" rx="2"/></clipPath>
 </defs>
-<rect x="0" y="9" width="{W}" height="2" rx="1" fill="#8B949E" opacity=".25"/>
+<rect x="0" y="9" width="{W}" height="2" rx="1" fill="{NEUTRAL}" opacity=".22"/>
 <g clip-path="url(#c)"><rect class="sweep" x="0" y="8" width="360" height="4" fill="url(#s)"/></g>
-<circle cx="{W / 2}" cy="10" r="3.5" fill="#00C2E0"/>
+<circle cx="{W / 2}" cy="10" r="3.5" fill="{VIOLET}"/>
 </svg>
 '''
 
@@ -235,14 +233,14 @@ def footer():
 <style>
 .sig{{fill:none;stroke:url(#g);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100 100;stroke-dashoffset:0;animation:trace 3.6s cubic-bezier(.45,0,.55,1) infinite}}
 @keyframes trace{{0%{{stroke-dashoffset:100}}60%{{stroke-dashoffset:0}}100%{{stroke-dashoffset:-100}}}}
-.base{{fill:none;stroke:#8B949E;stroke-opacity:.22;stroke-width:2;stroke-linejoin:round}}
-.tag{{font:500 19px {MONO};fill:#8B949E}}
-.cur{{fill:#00C2E0;animation:blink 1.1s step-end infinite}}
+.base{{fill:none;stroke:{NEUTRAL};stroke-opacity:.2;stroke-width:2;stroke-linejoin:round}}
+.tag{{font:500 19px {MONO};fill:{NEUTRAL}}}
+.cur{{fill:{VIOLET};animation:blink 1.1s step-end infinite}}
 @keyframes blink{{50%{{opacity:0}}}}
 {REDUCED}
 </style>
 <defs><linearGradient id="g" x1="0" x2="{W}" y1="0" y2="0" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#00D9FF" stop-opacity="0"/><stop offset=".45" stop-color="#00C2E0"/><stop offset=".7" stop-color="#7C3AED"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient></defs>
+<stop offset="0" stop-color="{VIOLET}" stop-opacity="0"/><stop offset=".3" stop-color="{VIOLET}"/><stop offset=".7" stop-color="{VIOLET}"/><stop offset="1" stop-color="{VIOLET}" stop-opacity="0"/></linearGradient></defs>
 <path d="{d}" class="base"/>
 <path d="{d}" pathLength="100" class="sig"/>
 <text x="{W / 2}" y="132" text-anchor="middle" class="tag">// Building production systems that don't need hand-holding.</text>

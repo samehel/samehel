@@ -6,10 +6,10 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <defs>
-<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#00D9FF" stop-opacity="0"/><stop offset=".5" stop-color="#00C2E0"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect x="0" y="8" width="1200" height="4" rx="2"/></clipPath>
 </defs>
-<rect x="0" y="9" width="1200" height="2" rx="1" fill="#8B949E" opacity=".25"/>
+<rect x="0" y="9" width="1200" height="2" rx="1" fill="#A1A1AA" opacity=".22"/>
 <g clip-path="url(#c)"><rect class="sweep" x="0" y="8" width="360" height="4" fill="url(#s)"/></g>
-<circle cx="600.0" cy="10" r="3.5" fill="#00C2E0"/>
+<circle cx="600.0" cy="10" r="3.5" fill="#8B5CF6"/>
 </svg>

@@ -2,32 +2,30 @@
 <title id="t">Career timeline at a generative AI startup</title>
 <desc id="d">Generative AI startup for marketing and communications teams, remote, June 2026 to present. Joined as Full Stack Engineer in June 2026, full-time from July 2026 after passing probation, moved to AI Engineer, promoted to Senior AI Architect in October 2026.</desc>
 <style>
-.rail{stroke:#21262D;stroke-width:4;stroke-linecap:round}
-.prog{stroke:url(#g);stroke-width:4;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:0;animation:draw 3.0s cubic-bezier(.4,0,.2,1) 0.4s both}
+.rail{stroke:#1C1C1F;stroke-width:4;stroke-linecap:round}
+.prog{stroke:#A78BFA;stroke-width:4;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:0;animation:draw 3.0s cubic-bezier(.4,0,.2,1) 0.4s both}
 @keyframes draw{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
 .ms,.lab{animation:in .5s ease-out both}
 @keyframes in{from{opacity:.15}to{opacity:1}}
-.dot{fill:#0D1117;stroke:#00D9FF;stroke-width:3}
-.dot.now{stroke:#7C3AED}
-.pip{fill:#00D9FF}
-.pip.now{fill:#7C3AED}
-.halo{fill:none;stroke:#7C3AED;stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0;animation:ring 2.2s ease-out 3.70s infinite}
+.dot{fill:#09090B;stroke:#A78BFA;stroke-width:3}
+.dot.now{stroke:#C4B5FD}
+.pip{fill:#A78BFA}
+.pip.now{fill:#C4B5FD}
+.halo{fill:none;stroke:#C4B5FD;stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0;animation:ring 2.2s ease-out 3.70s infinite}
 @keyframes ring{0%{opacity:.7;transform:scale(.6)}80%,100%{opacity:0;transform:scale(1.7)}}
-.date{font:700 17px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#00D9FF;letter-spacing:1px}
-.date.now{fill:#7C3AED}
-.role{font:700 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#E6EDF3}
-.sub{font:500 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#8B949E}
-.head{font:700 16px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#8B949E;letter-spacing:1.5px}
+.date{font:700 17px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#A78BFA;letter-spacing:1px}
+.date.now{fill:#C4B5FD}
+.role{font:700 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#FAFAFA}
+.sub{font:500 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#A1A1AA}
+.head{font:700 16px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#A1A1AA;letter-spacing:1.5px}
 .live{animation:blink 1.6s ease-in-out infinite}
 @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
-.foot{font:500 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#E6EDF3;animation:in .8s ease-out 3.40s both}
+.foot{font:500 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#FAFAFA;animation:in .8s ease-out 3.40s both}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
-<defs><linearGradient id="g" x1="150" y1="0" x2="1050" y2="0" gradientUnits="userSpaceOnUse">
-<stop offset="0" stop-color="#00D9FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
-<rect x="1" y="1" width="1198" height="338" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="338" rx="16" fill="#09090B" stroke="#27272A" stroke-width="2"/>
 <text x="48" y="48" class="head">GENERATIVE AI STARTUP · MARKETING &amp; COMMS TEAMS</text>
-<g class="live"><circle cx="902" cy="42" r="5" fill="#3FB950"/></g>
+<g class="live"><circle cx="902" cy="42" r="5" fill="#4ADE80"/></g>
 <text x="1152" y="48" text-anchor="end" class="head">REMOTE · JUN 2026 — NOW</text>
 <line x1="150" y1="150" x2="1050" y2="150" class="rail"/>
 <line x1="150" y1="150" x2="1050" y2="150" class="prog"/>
@@ -65,6 +63,6 @@
 <text x="1050" y="202" text-anchor="middle" class="role now">Senior AI Architect</text>
 <text x="1050" y="230" text-anchor="middle" class="sub">Promoted · current role</text>
 </g>
-<line x1="48" y1="272" x2="1152" y2="272" stroke="#21262D" stroke-width="1.5"/>
+<line x1="48" y1="272" x2="1152" y2="272" stroke="#1C1C1F" stroke-width="1.5"/>
 <text x="600.0" y="310" text-anchor="middle" class="foot">Designing and delivering AI microservices end to end, LLM integrations included.</text>
 </svg>
