@@ -90,8 +90,67 @@ education:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
-  <img src="./assets/skills-dark.svg" width="100%" alt="Skills. AI and ML: LLMs and agents, FastAPI, PyTorch, Scikit-learn, Hugging Face, Claude Code. Backend: C#, .NET, Node.js, Express, Python, Django, Redis. Frontend: TypeScript, React, Next.js, Tailwind, Vite, HTML5, CSS. Data and DevOps: MySQL, PostgreSQL, MongoDB, Docker, GitHub Actions, Nginx, Linux.">
+  <img src="./assets/skills-dark.svg" width="100%" alt="stack.yaml in nvim. ai_ml: LLMs and agents, FastAPI, PyTorch, Scikit-learn, Hugging Face, Claude Code. backend: C#, .NET, Node.js, Express, Python, Django, Redis. frontend: TypeScript, React, Next.js, Tailwind, Vite, HTML5, CSS. data_ops: MySQL, PostgreSQL, MongoDB, Docker, GitHub Actions, Nginx, Linux.">
 </picture>
+
+<sub>▸ click a command to run it</sub>
+
+<details>
+<summary><code>$ stack show ai_ml</code> &nbsp;<sub>LLMs, agents &amp; ML · current focus</sub></summary>
+
+```yaml
+ai_ml:
+  llm:        [LLM APIs, AI agents, prompt engineering]
+  services:   [FastAPI, AI microservices]
+  ml:         [PyTorch, Scikit-learn, Hugging Face, ML pipelines]
+  tooling:    [Claude Code, Google Antigravity, Gemini, Perplexity, Windsurf]
+  used_at:    [Sequencr AI, Freelance]
+```
+
+</details>
+
+<details>
+<summary><code>$ stack show backend</code> &nbsp;<sub>APIs, services &amp; architecture</sub></summary>
+
+```yaml
+backend:
+  languages:     [C#, Python, TypeScript, JavaScript]
+  frameworks:    [ASP.NET Core, .NET Framework, Node.js, Express, Django, FastAPI]
+  architecture:  [Clean Architecture, CQRS, MediatR, Layered, Modular]
+  caching:       [Redis]
+  security:      [OWASP-aligned authentication & authorization]
+  used_at:       [Sequencr AI, Misr Technology Services, Freelance]
+```
+
+</details>
+
+<details>
+<summary><code>$ stack show frontend</code> &nbsp;<sub>UI &amp; web apps</sub></summary>
+
+```yaml
+frontend:
+  core:      [TypeScript, React, Next.js]
+  styling:   [Tailwind CSS, Bootstrap, HTML5, CSS3]
+  tooling:   [Vite]
+  used_at:   [Misr Technology Services, Freelance]
+```
+
+</details>
+
+<details>
+<summary><code>$ stack show data_ops</code> &nbsp;<sub>databases, infra &amp; delivery</sub></summary>
+
+```yaml
+data_ops:
+  databases:   [PostgreSQL, MySQL, SQLite, MongoDB, Redis]
+  containers:  [Docker]
+  ci_cd:       [GitHub Actions]
+  servers:     [Ubuntu VPS, Nginx reverse proxy, PM2]
+  hardening:   [Certbot TLS, UFW, Fail2Ban, SSH key auth]
+  testing:     [Selenium (internal C# automation library)]
+```
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
