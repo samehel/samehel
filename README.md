@@ -16,16 +16,25 @@
 
 ## `$ whoami`
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/whoami-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/whoami-light.svg">
+  <img src="https://raw.githubusercontent.com/samehel/samehel/output/whoami-dark.svg" width="100%" alt="whoami.yaml: Sameh Elwakeel, Senior AI Architect at Sequencr AI since Oct 2026, remote. Freelance since 2019, corporate since 2022. Based in Cairo, Egypt; Canadian citizen. MSc Software Engineering at Cairo University in progress; BSc Software Engineering, First-Class Honours, LSBU / BUE.">
+</picture>
+
+<details>
+<summary><code>$ cat whoami.yaml --raw</code> &nbsp;<sub>plain text, copy-friendly</sub></summary>
+
 ```yaml
 name: Sameh Elwakeel
-role: Senior AI Architect
-currently:
-  at: Sequencr AI (generative AI for PR, comms & marketing)
-  since: Jun 2026
-  mode: Remote
+role: Senior AI Architect            # since Oct 2026
+current:
+  company: Sequencr AI
+  since: 2026-06
+  mode: remote
 experience:
-  freelance: 7+ years
-  corporate: 4+ years
+  freelance: since 2019-03
+  corporate: since 2022-10
 location: Cairo, Egypt
 citizenship: Canadian
 stack_focus:
@@ -36,16 +45,15 @@ stack_focus:
   - Python / FastAPI / Django
   - MySQL / PostgreSQL / MongoDB / Redis
   - Docker / Nginx / PM2 / GitHub Actions
-ai_tooling:
-  - Claude Code
-  - Google Antigravity
-  - Gemini / Perplexity / Windsurf
+ai_tooling: [Claude Code, Google Antigravity, Gemini, Perplexity, Windsurf]
 education:
   masters:
     degree: Software Engineering @ Cairo University (In Progress)
     thesis: "Quantifying Non-Determinism and the Cost of Reproducibility in CNN and GNN Training"
   bachelors: Software Engineering, First-Class Honours @ LSBU / BUE
 ```
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
