@@ -1,39 +1,39 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=<+👋+Hello,+World!+/>;+<+👋+Hola,+World!+/>;+<+👋+Namaste,+World!+/>;+<+👋+أهلا,+World!+/>;+<+👋+Nĭ+Hăo,+World!+/>;+<+👋+Bonjour,+World!+/>;+<+👋+Ciao,+World!+/>;&center=true&size=30&color=00D9FF&background=00000000&vCenter=true&width=600&height=50" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" width="100%" alt="Sameh Elwakeel, Senior AI Architect. Ontario, Canada and Cairo, Egypt.">
+</picture>
+
+<a href="https://samehel.dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2600&pause=900&color=00D9FF&center=true&vCenter=true&width=640&height=48&lines=%3C+%F0%9F%91%8B+Hello,+World!+%2F%3E;%3C+%F0%9F%91%8B+Hola,+World!+%2F%3E;%3C+%F0%9F%91%8B+Namaste,+World!+%2F%3E;%3C+%F0%9F%91%8B+%D8%A3%D9%87%D9%84%D8%A7,+World!+%2F%3E;%3C+%F0%9F%91%8B+N%C7%90+H%C4%83o,+World!+%2F%3E;%3C+%F0%9F%91%8B+Bonjour,+World!+%2F%3E;%3C+%F0%9F%91%8B+Ciao,+World!+%2F%3E;Designing+AI+microservices+end+to+end;Shipping+LLM+integrations+%26+AI+agents" alt="Hello, World! in seven languages, then: designing AI microservices end to end, shipping LLM integrations and AI agents" />
 </a>
-
-<br/>
-
-```
-╔═══════════════════════════════════════════════════════════════╗
-║      SAMEH ELWAKEEL  //  FULLSTACK SOFTWARE ENGINEER          ║
-║      Ontario, Canada  ·  Cairo, Egypt  ·  Canadian-Egyptian   ║
-║                       samehel.dev                             ║
-╚═══════════════════════════════════════════════════════════════╝
-```
 
 </div>
 
------
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## `$ whoami`
 
 ```yaml
 name: Sameh Elwakeel
-role: Fullstack Software Engineer
+role: Senior AI Architect
+currently:
+  at: Generative AI startup for marketing & communications teams
+  since: Jun 2026
+  mode: Remote
 experience:
-  freelance: 6+ years
-  corporate: 3+ years
+  freelance: 7+ years
+  corporate: 4+ years
 location: Cairo, Egypt
 citizenship: Canadian
-open_to: Remote · Relocation to Canada
 stack_focus:
+  - LLM integration / AI agents
   - C# / .NET / ASP.NET Core
   - TypeScript / React / Next.js
   - Node.js / Express
-  - Python / Django
+  - Python / FastAPI / Django
   - MySQL / PostgreSQL / MongoDB / Redis
   - Docker / Nginx / PM2 / GitHub Actions
 ai_tooling:
@@ -41,15 +41,52 @@ ai_tooling:
   - Google Antigravity
   - Gemini / Perplexity / Windsurf
 education:
-  masters: Software Engineering @ Cairo University (In Progress)
+  masters:
+    degree: Software Engineering @ Cairo University (In Progress)
+    thesis: "Quantifying Non-Determinism and the Cost of Reproducibility in CNN and GNN Training"
   bachelors: Software Engineering, First-Class Honours @ LSBU / BUE
 ```
 
------
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## `$ cat ./experience`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg">
+  <img src="./assets/timeline-dark.svg" width="100%" alt="Career timeline: Full Stack Engineer (Jun 2026), full-time after probation (Jul 2026), AI Engineer, Senior AI Architect (Oct 2026).">
+</picture>
+
+**Senior AI Architect** · Generative AI startup for marketing & communications teams · Remote · *Jun 2026 to present*
+
+- Design and deliver AI microservices end to end, including LLM integrations.
+- Promoted to **Senior AI Architect** in Oct 2026, after moving from Full Stack Engineer to **AI Engineer**.
+- Joined as **Full Stack Engineer** in Jun 2026; full-time from Jul 2026 after passing probation.
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## `$ ls ./skills`
 
 <div align="center">
+
+### ◈ AI & ML
+
+![LLM](https://img.shields.io/badge/LLM_Integration-0D1117?style=for-the-badge&logo=openai&logoColor=00D9FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Claude Code](https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=00D9FF)
+
+### ◈ Backend
+
+![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=00D9FF)
+![.NET](https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![Django](https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=44B78B)
+![Redis](https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=DC382D)
 
 ### ◈ Frontend
 
@@ -61,16 +98,6 @@ education:
 ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
 
-### ◈ Backend
-
-![C#](https://img.shields.io/badge/C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=00D9FF)
-![.NET](https://img.shields.io/badge/.NET-0D1117?style=for-the-badge&logo=dotnet&logoColor=512BD4)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Django](https://img.shields.io/badge/Django-0D1117?style=for-the-badge&logo=django&logoColor=092E20)
-![Redis](https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=DC382D)
-
 ### ◈ Databases & DevOps
 
 ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
@@ -81,28 +108,29 @@ education:
 ![Nginx](https://img.shields.io/badge/Nginx-0D1117?style=for-the-badge&logo=nginx&logoColor=009639)
 ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
 
-### ◈ AI & ML
-
-![LLM](https://img.shields.io/badge/LLM_Integration-0D1117?style=for-the-badge&logo=openai&logoColor=00D9FF)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-0D1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![Claude Code](https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=00D9FF)
-
 </div>
 
------
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## `$ cat ./stats`
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samehel&theme=github_dark" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samehel&theme=github_dark" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=samehel&theme=github_dark&utcOffset=2" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samehel&theme=github_dark" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samehel&theme=github_dark" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=samehel&theme=github_dark&utcOffset=2" alt="Productive time" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/samehel/samehel/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph">
+</picture>
 
 </div>
 
------
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## `$ ./connect`
 
@@ -110,18 +138,12 @@ education:
 
 <a href="https://samehel.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=safari&logoColor=00D9FF" /></a> <a href="https://linkedin.com/in/sameh-elwakeel" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a> <a href="https://github.com/samehel" target="_blank"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://dev.to/samehel" target="_blank"><img src="https://img.shields.io/badge/dev.to-0D1117?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
 
-[![](https://visitcount.itsvg.in/api?id=samehel&icon=3&color=6)](https://visitcount.itsvg.in)
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=samehel&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile views" />
 
 </div>
 
------
+<br/>
 
-<div align="center">
-<sub>
-
-```
-// Building production systems that don't need hand-holding.
-```
-
-</sub>
-</div>
+<img src="./assets/footer.svg" width="100%" alt="// Building production systems that don't need hand-holding.">

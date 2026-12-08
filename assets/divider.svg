@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" role="img" aria-label="Section divider">
+<title>Section divider</title>
+<style>
+.sweep{animation:sweep 4.5s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes sweep{from{transform:translateX(-360px)}to{transform:translateX(1200px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#00D9FF" stop-opacity="0"/><stop offset=".5" stop-color="#00C2E0"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="0" y="8" width="1200" height="4" rx="2"/></clipPath>
+</defs>
+<rect x="0" y="9" width="1200" height="2" rx="1" fill="#8B949E" opacity=".25"/>
+<g clip-path="url(#c)"><rect class="sweep" x="0" y="8" width="360" height="4" fill="url(#s)"/></g>
+<circle cx="600.0" cy="10" r="3.5" fill="#00C2E0"/>
+</svg>
