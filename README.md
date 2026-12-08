@@ -67,48 +67,11 @@ education:
 
 ## `$ ls ./skills`
 
-<div align="center">
-
-### ◈ AI & ML
-
-![LLM](https://img.shields.io/badge/LLM_Integration-18181B?style=for-the-badge&logo=openai&logoColor=A78BFA)
-![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=for-the-badge&logo=fastapi&logoColor=A78BFA)
-![PyTorch](https://img.shields.io/badge/PyTorch-18181B?style=for-the-badge&logo=pytorch&logoColor=A78BFA)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-18181B?style=for-the-badge&logo=scikitlearn&logoColor=A78BFA)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-18181B?style=for-the-badge&logo=huggingface&logoColor=A78BFA)
-![Claude Code](https://img.shields.io/badge/Claude_Code-18181B?style=for-the-badge&logo=anthropic&logoColor=A78BFA)
-
-### ◈ Backend
-
-![C#](https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=A1A1AA)
-![.NET](https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=A1A1AA)
-![Node.js](https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=A1A1AA)
-![Express](https://img.shields.io/badge/Express-18181B?style=for-the-badge&logo=express&logoColor=A1A1AA)
-![Python](https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=A1A1AA)
-![Django](https://img.shields.io/badge/Django-18181B?style=for-the-badge&logo=django&logoColor=A1A1AA)
-![Redis](https://img.shields.io/badge/Redis-18181B?style=for-the-badge&logo=redis&logoColor=A1A1AA)
-
-### ◈ Frontend
-
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=A1A1AA)
-![React](https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=A1A1AA)
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=for-the-badge&logo=nextdotjs&logoColor=A1A1AA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-18181B?style=for-the-badge&logo=tailwindcss&logoColor=A1A1AA)
-![Vite](https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=A1A1AA)
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=A1A1AA)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=A1A1AA)
-
-### ◈ Databases & DevOps
-
-![MySQL](https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=A1A1AA)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=A1A1AA)
-![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=for-the-badge&logo=mongodb&logoColor=A1A1AA)
-![Docker](https://img.shields.io/badge/Docker-18181B?style=for-the-badge&logo=docker&logoColor=A1A1AA)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=for-the-badge&logo=githubactions&logoColor=A1A1AA)
-![Nginx](https://img.shields.io/badge/Nginx-18181B?style=for-the-badge&logo=nginx&logoColor=A1A1AA)
-![Linux](https://img.shields.io/badge/Linux-18181B?style=for-the-badge&logo=linux&logoColor=A1A1AA)
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-light.svg">
+  <img src="./assets/skills-dark.svg" width="100%" alt="Skills. AI and ML: LLMs and agents, FastAPI, PyTorch, Scikit-learn, Hugging Face, Claude Code. Backend: C#, .NET, Node.js, Express, Python, Django, Redis. Frontend: TypeScript, React, Next.js, Tailwind, Vite, HTML5, CSS. Data and DevOps: MySQL, PostgreSQL, MongoDB, Docker, GitHub Actions, Nginx, Linux.">
+</picture>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
