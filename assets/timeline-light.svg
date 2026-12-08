@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
-<title id="t">Career timeline at a generative AI startup</title>
-<desc id="d">Generative AI startup for marketing and communications teams, remote, June 2026 to present. Joined as Full Stack Engineer in June 2026, full-time from July 2026 after passing probation, moved to AI Engineer, promoted to Senior AI Architect in October 2026.</desc>
+<title id="t">Career progression at Sequencr AI</title>
+<desc id="d">Sequencr AI, generative AI for PR, communications and marketing teams, remote, June 2026 to present. Joined part-time as Full Stack Engineer in June 2026, full-time from July 2026, passed probation and became Fullstack AI Engineer in September 2026, promoted to Senior AI Architect in October 2026.</desc>
 <style>
 .rail{stroke:#EDEDF0;stroke-width:4;stroke-linecap:round}
 .prog{stroke:#7C3AED;stroke-width:4;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:0;animation:draw 3.0s cubic-bezier(.4,0,.2,1) 0.4s both}
@@ -24,7 +24,7 @@
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 <rect x="1" y="1" width="1198" height="338" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
-<text x="48" y="48" class="head">GENERATIVE AI STARTUP · MARKETING &amp; COMMS TEAMS</text>
+<text x="48" y="48" class="head">SEQUENCR AI · AI FOR PR, COMMS &amp; MARKETING</text>
 <g class="live"><circle cx="902" cy="42" r="5" fill="#16A34A"/></g>
 <text x="1152" y="48" text-anchor="end" class="head">REMOTE · JUN 2026 — NOW</text>
 <line x1="150" y1="150" x2="1050" y2="150" class="rail"/>
@@ -37,7 +37,7 @@
 <g class="lab" style="animation-delay:0.50s">
 <text x="150" y="114" text-anchor="middle" class="date">JUN 2026</text>
 <text x="150" y="202" text-anchor="middle" class="role">Full Stack Engineer</text>
-<text x="150" y="230" text-anchor="middle" class="sub">Joined the team</text>
+<text x="150" y="230" text-anchor="middle" class="sub">Joined part-time</text>
 </g><g class="ms" style="animation-delay:1.40s">
 <circle cx="450" cy="150" r="15" class="dot"/>
 <circle cx="450" cy="150" r="6" class="pip"/>
@@ -45,15 +45,15 @@
 <g class="lab" style="animation-delay:1.50s">
 <text x="450" y="114" text-anchor="middle" class="date">JUL 2026</text>
 <text x="450" y="202" text-anchor="middle" class="role">Full-time</text>
-<text x="450" y="230" text-anchor="middle" class="sub">Probation passed</text>
+<text x="450" y="230" text-anchor="middle" class="sub">Left previous role to join</text>
 </g><g class="ms" style="animation-delay:2.40s">
 <circle cx="750" cy="150" r="15" class="dot"/>
 <circle cx="750" cy="150" r="6" class="pip"/>
 </g>
 <g class="lab" style="animation-delay:2.50s">
-<text x="750" y="114" text-anchor="middle" class="date">2026</text>
-<text x="750" y="202" text-anchor="middle" class="role">AI Engineer</text>
-<text x="750" y="230" text-anchor="middle" class="sub">Moved to the AI track</text>
+<text x="750" y="114" text-anchor="middle" class="date">SEP 2026</text>
+<text x="750" y="202" text-anchor="middle" class="role">Fullstack AI Engineer</text>
+<text x="750" y="230" text-anchor="middle" class="sub">Passed probation</text>
 </g><g class="ms" style="animation-delay:3.40s">
 <circle cx="1050" cy="150" r="15" class="dot now"/>
 <circle cx="1050" cy="150" r="6" class="pip now"/>

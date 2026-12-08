@@ -20,7 +20,7 @@
 name: Sameh Elwakeel
 role: Senior AI Architect
 currently:
-  at: Generative AI startup for marketing & communications teams
+  at: Sequencr AI (generative AI for PR, comms & marketing)
   since: Jun 2026
   mode: Remote
 experience:
@@ -52,16 +52,36 @@ education:
 ## `$ cat ./experience`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg">
-  <img src="./assets/timeline-dark.svg" width="100%" alt="Career timeline: Full Stack Engineer (Jun 2026), full-time after probation (Jul 2026), AI Engineer, Senior AI Architect (Oct 2026).">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/career-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/career-light.svg">
+  <img src="https://raw.githubusercontent.com/samehel/samehel/output/career-dark.svg" width="100%" alt="Career timeline: freelance since Mar 2019; Misr Technology Services Oct 2022 to Jul 2026; Sequencr AI since Jun 2026, now Senior AI Architect.">
 </picture>
 
-**Senior AI Architect** · Generative AI startup for marketing & communications teams · Remote · *Jun 2026 to present*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg">
+  <img src="./assets/timeline-dark.svg" width="100%" alt="Sequencr AI: Full Stack Engineer part-time (Jun 2026), full-time (Jul 2026), Fullstack AI Engineer after probation (Sep 2026), Senior AI Architect (Oct 2026).">
+</picture>
+
+#### [Sequencr AI](https://www.linkedin.com/company/sequencr-ai) · Senior AI Architect
+<sub>Remote · Jun 2026 – Present · generative AI for PR, comms &amp; marketing teams</sub>
 
 - Design and deliver AI microservices end to end, including LLM integrations.
-- Promoted to **Senior AI Architect** in Oct 2026, after moving from Full Stack Engineer to **AI Engineer**.
-- Joined as **Full Stack Engineer** in Jun 2026; full-time from Jul 2026 after passing probation.
+- Joined part-time as Full Stack Engineer (Jun 2026) and went full-time in Jul 2026. Passed probation and moved to Fullstack AI Engineer (Sep 2026), then was promoted to **Senior AI Architect** (Oct 2026).
+
+#### Misr Technology Services · [Nafeza.gov.eg](https://www.nafeza.gov.eg) · Fullstack Software Engineer
+<sub>Oct 2022 – Jul 2026 · Jr. Fullstack Software Engineer until Oct 2024</sub>
+
+- Owned two independent modules of Nafeza.gov.eg end to end, a platform used by customs employees across Egypt.
+- Built a .NET Core backend (Clean Architecture, CQRS, MediatR) with a modular React + TypeScript frontend on MySQL, Redis and Docker, and extended the legacy .NET Framework systems.
+- Co-led an internal C# Selenium library that automated system-wide testing; its documentation was adopted by 15+ developers.
+
+#### Freelance · Fullstack Software Engineer
+<sub>Mar 2019 – Present · 13+ clients across 7 countries</sub>
+
+- Designed, built and deployed full-stack applications across 20+ projects (React, Next.js, Node.js, Django, C#/.NET), as sole developer on 90% of engagements.
+- Delivered AI-integrated applications with LLM APIs, prompt engineering and ML pipelines.
+- Ran the full deployment stack: Ubuntu VPS, Nginx, GitHub Actions CI/CD, Certbot TLS and UFW/Fail2Ban hardening.
 
 <img src="./assets/divider.svg" width="100%" alt="">
 

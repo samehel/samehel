@@ -141,9 +141,9 @@ def timeline(t):
     xs = [150, 450, 750, 1050]
     y = 150
     steps = [
-        ("JUN 2026", "Full Stack Engineer", "Joined the team"),
-        ("JUL 2026", "Full-time", "Probation passed"),
-        ("2026", "AI Engineer", "Moved to the AI track"),
+        ("JUN 2026", "Full Stack Engineer", "Joined part-time"),
+        ("JUL 2026", "Full-time", "Left previous role to join"),
+        ("SEP 2026", "Fullstack AI Engineer", "Passed probation"),
         ("OCT 2026", "Senior AI Architect", "Promoted · current role"),
     ]
     total = 3.0
@@ -164,8 +164,8 @@ def timeline(t):
 </g>''')
     end_at = start + total
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">Career timeline at a generative AI startup</title>
-<desc id="d">Generative AI startup for marketing and communications teams, remote, June 2026 to present. Joined as Full Stack Engineer in June 2026, full-time from July 2026 after passing probation, moved to AI Engineer, promoted to Senior AI Architect in October 2026.</desc>
+<title id="t">Career progression at Sequencr AI</title>
+<desc id="d">Sequencr AI, generative AI for PR, communications and marketing teams, remote, June 2026 to present. Joined part-time as Full Stack Engineer in June 2026, full-time from July 2026, passed probation and became Fullstack AI Engineer in September 2026, promoted to Senior AI Architect in October 2026.</desc>
 <style>
 .rail{{stroke:{t["edge"]};stroke-width:4;stroke-linecap:round}}
 .prog{{stroke:{t["accent"]};stroke-width:4;stroke-linecap:round;stroke-dasharray:{span};stroke-dashoffset:0;animation:draw {total}s cubic-bezier(.4,0,.2,1) {start}s both}}
@@ -189,7 +189,7 @@ def timeline(t):
 {REDUCED}
 </style>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="16" fill="{t["panel"]}" stroke="{t["border"]}" stroke-width="2"/>
-<text x="48" y="48" class="head">GENERATIVE AI STARTUP · MARKETING &amp; COMMS TEAMS</text>
+<text x="48" y="48" class="head">SEQUENCR AI · AI FOR PR, COMMS &amp; MARKETING</text>
 <g class="live"><circle cx="{W - 298}" cy="42" r="5" fill="{t["ok"]}"/></g>
 <text x="{W - 48}" y="48" text-anchor="end" class="head">REMOTE · JUN 2026 — NOW</text>
 <line x1="{xs[0]}" y1="{y}" x2="{xs[-1]}" y2="{y}" class="rail"/>
