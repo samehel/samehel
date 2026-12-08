@@ -116,9 +116,25 @@ education:
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=samehel&theme=github_dark" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=samehel&theme=github_dark" alt="Repos per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=samehel&theme=github_dark&utcOffset=2" alt="Productive time" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/stats-overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/stats-overview-light.svg">
+  <img src="https://raw.githubusercontent.com/samehel/samehel/output/stats-overview-dark.svg" width="100%" alt="Contribution overview: all-time total, last 12 months, streaks, active days and yearly trend">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/stats-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/stats-activity-light.svg">
+  <img src="https://raw.githubusercontent.com/samehel/samehel/output/stats-activity-dark.svg" width="100%" alt="Weekly contributions over the last 52 weeks with a 4-week moving average and median">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/stats-languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samehel/samehel/output/stats-languages-light.svg">
+  <img src="https://raw.githubusercontent.com/samehel/samehel/output/stats-languages-dark.svg" width="100%" alt="Language mix and average contributions per weekday">
+</picture>
+
+<sub>Rebuilt daily from the GitHub API by <a href="./scripts/build_stats.py"><code>scripts/build_stats.py</code></a> · counts include private contributions · languages weighted √bytes × √repos</sub>
 
 <br/><br/>
 
